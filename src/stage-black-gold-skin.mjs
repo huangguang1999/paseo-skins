@@ -6,7 +6,7 @@ export const STAGE_BLACK_GOLD_GLOBAL_KEY = "__PASEO_STAGE_BLACK_GOLD_SKIN__";
 
 const STAGE_BLACK_GOLD_CONFIGURATION = {
   globalKey: STAGE_BLACK_GOLD_GLOBAL_KEY,
-  version: 24,
+  version: 25,
   styleIdentifier: STAGE_BLACK_GOLD_STYLE_ID,
   overlayIdentifier: STAGE_BLACK_GOLD_OVERLAY_ID,
   heroImageDataUrl: null,
@@ -390,6 +390,19 @@ function installStageBlackGoldSkin(configuration) {
     }
   };
 
+  // Drawers, sheets and lightboxes cover content that keeps rendering below them.
+  // A 4% wash or a glass gradient on their fill lets that content show through
+  // their text, so floating layers keep the fill and borders the host or plugin gave them.
+  const floatingLayerSelector = '[role="dialog"], [aria-modal="true"]';
+  const isFloatingLayer = (element, computedStyle) => {
+    if (element.closest(floatingLayerSelector)) return true;
+    if (computedStyle.position !== "absolute" && computedStyle.position !== "fixed") {
+      return false;
+    }
+    const zIndex = Number.parseInt(computedStyle.zIndex, 10);
+    return Number.isFinite(zIndex) && zIndex > 0 && computedStyle.boxShadow !== "none";
+  };
+
   const applyElementTheme = (element) => {
     if (
       !(element instanceof HTMLElement) ||
@@ -398,6 +411,7 @@ function installStageBlackGoldSkin(configuration) {
       return;
     }
     const computedStyle = getComputedStyle(element);
+    const keepsOwnFill = isFloatingLayer(element, computedStyle);
     const isSidebarInteractiveItem = element.matches(sidebarInteractiveItemSelector);
     const isInteractiveElement =
       computedStyle.cursor === "pointer" ||
@@ -410,19 +424,23 @@ function installStageBlackGoldSkin(configuration) {
       : null;
     const rectangle = element.getBoundingClientRect();
     const isLargeApplicationSurface =
+      !keepsOwnFill &&
       rectangle.width >= window.innerWidth * 0.45 &&
       rectangle.height >= window.innerHeight * 0.45;
     const isTallNavigationSurface =
+      !keepsOwnFill &&
       rectangle.width >= 160 &&
       rectangle.width <= window.innerWidth * 0.38 &&
       rectangle.height >= window.innerHeight * 0.72;
     const isBottomChromeSurface =
+      !keepsOwnFill &&
       rectangle.x >= window.innerWidth * 0.15 &&
       rectangle.width >= window.innerWidth * 0.45 &&
       rectangle.height >= 64 &&
       rectangle.height <= 220 &&
       rectangle.bottom >= window.innerHeight - 2;
     const isTopChromeSurface =
+      !keepsOwnFill &&
       rectangle.x >= window.innerWidth * 0.15 &&
       rectangle.width >= window.innerWidth * 0.45 &&
       rectangle.height >= 28 &&

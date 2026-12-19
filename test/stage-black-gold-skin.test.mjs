@@ -95,8 +95,8 @@ class FakeElement {
         if (prefix) return testIdentifier.startsWith(prefix);
         if (normalizedCandidate === this.tagName.toLowerCase()) return true;
         if (normalizedCandidate === "[aria-selected]") return this.getAttribute("aria-selected") !== null;
-        const role = normalizedCandidate.match(/^\[role="([^"]+)"\]$/)?.[1];
-        return role ? this.getAttribute("role") === role : false;
+        const attribute = normalizedCandidate.match(/^\[([a-z-]+)="([^"]+)"\]$/);
+        return attribute ? this.getAttribute(attribute[1]) === attribute[2] : false;
       });
   }
 
@@ -174,6 +174,9 @@ function createRendererHarness({ flushAnimationFrames = false } = {}) {
         backgroundColor: element.style.getPropertyValue("background-color") || element.computedStyle.backgroundColor,
         color: element.style.getPropertyValue("color") || element.computedStyle.color,
         cursor: element.computedStyle.cursor,
+        position: element.computedStyle.position ?? "static",
+        zIndex: element.computedStyle.zIndex ?? "auto",
+        boxShadow: element.computedStyle.boxShadow ?? "none",
         getPropertyValue: (property) =>
           element.style.getPropertyValue(property) || element.computedStyle[property] || "rgba(0, 0, 0, 0)",
       }),
@@ -510,6 +513,45 @@ test("chat find keeps an opaque surface and readable controls on native themes",
   assert.match(style.textContent, /#better-paseo-find input \{[^}]*background: var\(--colors-surface1,/);
   assert.match(style.textContent, /#better-paseo-find::placeholder \{[^}]*var\(--colors-foreground-muted,/);
   assert.match(style.textContent, /#better-paseo-find button:hover \{[^}]*var\(--colors-accent,/);
+});
+
+test("floating drawers and lightboxes keep their own fill instead of the surface wash", () => {
+  const harness = createRendererHarness();
+  const root = harness.document.documentElement;
+  root.computedStyle["--colors-surface0"] = "#000000";
+  root.computedStyle["--colors-foreground"] = "#ffffff";
+  const createSurface = (rectangle, computedStyle = {}) => {
+    const element = new FakeElement();
+    Object.assign(element.computedStyle, { backgroundColor: "rgb(28, 28, 30)", ...computedStyle });
+    element.computedStyle["border-left-color"] = "rgba(255, 255, 255, 0.1)";
+    element.rectangle = { ...rectangle, bottom: rectangle.top + rectangle.height };
+    root.append(element);
+    return element;
+  };
+  const floating = { position: "absolute", zIndex: "45", boxShadow: "rgba(0, 0, 0, 0.18) 0px 8px 24px 0px" };
+  const pane = createSurface({ x: 400, top: 0, width: 1000, height: 900 });
+  const positionedPane = createSurface({ x: 400, top: 0, width: 1000, height: 900 }, { position: "absolute", zIndex: "1" });
+  const fullWidthDrawer = createSurface({ x: 400, top: 72, width: 1000, height: 828 }, floating);
+  const sideDrawer = createSurface({ x: 1100, top: 72, width: 340, height: 828 }, floating);
+  const modal = new FakeElement();
+  modal.setAttribute("aria-modal", "true");
+  const lightbox = new FakeElement();
+  lightbox.computedStyle.backgroundColor = "rgb(0, 0, 0)";
+  lightbox.rectangle = { x: 0, top: 0, width: 1440, height: 900, bottom: 900 };
+  modal.append(lightbox);
+  root.append(modal);
+
+  vm.runInNewContext(buildStageBlackGoldInjectionSource(), harness.context);
+  harness.flush();
+
+  for (const surface of [pane, positionedPane]) {
+    assert.match(surface.style.getPropertyValue("background-color"), /4%, transparent\)$/);
+  }
+  for (const layer of [fullWidthDrawer, sideDrawer, lightbox]) {
+    for (const property of ["background-color", "background-image", "backdrop-filter", "border-left-color"]) {
+      assert.equal(layer.style.getPropertyValue(property), "", property);
+    }
+  }
 });
 
 test("early fallback recoloring is removed when native theme tokens mount", () => {
