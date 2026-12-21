@@ -747,6 +747,58 @@ test("Seed and DeepSeek fallback icons use brand artwork and restore on destroy"
   assert.equal(deepSeekIcon.style.getPropertyValue("stroke"), "rgb(113, 113, 122)");
 });
 
+test("profile rows with fallback icons use Seed and DeepSeek brand artwork", () => {
+  const harness = createRendererHarness();
+  const root = harness.document.documentElement;
+  const createFallbackIcon = () => {
+    const icon = new FakeSvgElement("svg");
+    icon.setAttribute("fill", "none");
+    icon.setAttribute("stroke", "#71717a");
+    const path = new FakeSvgElement("path");
+    path.setAttribute("d", "M12 8V4H8");
+    path.setAttribute("stroke", "#71717a");
+    icon.append(path);
+    return { icon, path };
+  };
+
+  const seedPickerRow = new FakeElement();
+  seedPickerRow.setAttribute("data-testid", "model-profile-row-agent_profile_seed");
+  seedPickerRow.textContent = "Seed Serving Dev Test 20261128\nSeed · Seed Serving Dev Test 20261128 · Bypass · High";
+  const { icon: seedPickerIcon, path: seedPickerPath } = createFallbackIcon();
+  seedPickerRow.append(seedPickerIcon);
+  root.append(seedPickerRow);
+
+  const deepSeekSettingsRow = new FakeElement();
+  deepSeekSettingsRow.setAttribute("data-testid", "agent-profile-row-agent_profile_deepseek");
+  deepSeekSettingsRow.textContent = "DeepSeek V4.1 Flash 1214\nDeepSeek · Bypass\n省 Claude 用量时的执行型子 Agent";
+  const { icon: deepSeekSettingsIcon, path: deepSeekSettingsPath } = createFallbackIcon();
+  deepSeekSettingsRow.append(deepSeekSettingsIcon);
+  root.append(deepSeekSettingsRow);
+
+  const claudeRow = new FakeElement();
+  claudeRow.setAttribute("data-testid", "model-profile-row-agent_profile_opus");
+  claudeRow.textContent = "Opus 5.5\nClaude · Opus 5.5 · Bypass · Extra high";
+  const claudeIcon = new FakeSvgElement("svg");
+  const claudePath = new FakeSvgElement("path");
+  claudePath.setAttribute("d", "M4.709 15.955l4.72-2.647");
+  claudeIcon.append(claudePath);
+  claudeRow.append(claudeIcon);
+  root.append(claudeRow);
+
+  vm.runInNewContext(buildStageBlackGoldInjectionSource(), harness.context);
+  harness.flush();
+
+  assert.equal(seedPickerIcon.children.length, 4);
+  assert.match(seedPickerIcon.children[0].getAttribute("d"), /^M5\.31 15\.756/);
+  assert.equal(deepSeekSettingsIcon.children.length, 1);
+  assert.match(deepSeekSettingsIcon.children[0].getAttribute("d"), /^M23\.748 4\.482/);
+  assert.equal(claudeIcon.children[0], claudePath);
+
+  harness.context.window.__PASEO_STAGE_BLACK_GOLD_SKIN__.destroy();
+  assert.equal(seedPickerIcon.children[0], seedPickerPath);
+  assert.equal(deepSeekSettingsIcon.children[0], deepSeekSettingsPath);
+});
+
 test("stage black gold verification checks renderer safety and theme identity", () => {
   const source = buildStageBlackGoldVerificationSource({ expectedThemeId: "stage-black-gold" });
 
