@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "renminwansui",
+  "version": "0.1.0",
+  "name": "中华人民共和国万岁",
+  "description": "由 DreamSkin 社区主题「中华人民共和国万岁」适配，保留原背景图。",
+  "image": "renminwansui.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#151111",
+    "panel": "#201b1b",
+    "panelAlt": "#2f2626",
+    "accent": "#cb8e2d",
+    "glow": "#d8aa62",
+    "text": "#f2eeee",
+    "muted": "#959191",
+    "line": "#413d3d"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "0c52d3752d6394043ff7bb7f8900dd696d3c519c86f0acc9fd028daba200c6bc",
+    "bytes": 64519,
+    "width": 1242,
+    "height": 700
+  }
+}

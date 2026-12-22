@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "friends-wine",
+  "version": "0.1.0",
+  "name": "哦耶耶~桃花谢了有玫瑰~",
+  "description": "由 DreamSkin 社区主题「哦耶耶~桃花谢了有玫瑰~」适配，保留原背景图。",
+  "image": "friends-wine.png",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.76,
+    "focusY": 0.4,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "rgba(252, 253, 250, 0.10)",
+    "panel": "rgba(252, 253, 250, 0.10)",
+    "panelAlt": "rgba(252, 253, 250, 0.10)",
+    "accent": "#0b1821",
+    "glow": "#bad4e3",
+    "text": "#0b1821",
+    "muted": "#09151d",
+    "line": "#7895a8"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "1acad98527052c4f311191aac606af41fc027664b31d128a9f46e44e41496a7c",
+    "bytes": 2402312,
+    "width": 1586,
+    "height": 992
+  }
+}

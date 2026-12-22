@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "ziyi",
+  "version": "1.0.0",
+  "name": "绯夜魔瞳",
+  "description": "由 DreamSkin 社区主题「绯夜魔瞳」适配，保留原背景图。",
+  "image": "ziyi.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#151214",
+    "panel": "#1f1c1e",
+    "panelAlt": "#2d272b",
+    "accent": "#f03da9",
+    "glow": "#f46ebf",
+    "text": "#f1eef0",
+    "muted": "#959294",
+    "line": "#413e40"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "cd81b36ec7025504dec0eec55085e9882272c72d1faec3252f0212a1a966db76",
+    "bytes": 3569058,
+    "width": 2912,
+    "height": 1632
+  }
+}

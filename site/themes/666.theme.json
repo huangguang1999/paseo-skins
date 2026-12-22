@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "666",
+  "version": "0.1.0",
+  "name": "666",
+  "description": "由 DreamSkin 社区主题「666」适配，保留原背景图。",
+  "image": "666.jpg",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.55,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#4475a7",
+    "panel": "#476194",
+    "panelAlt": "#5585d3",
+    "accent": "#4071c0",
+    "glow": "#7095d0",
+    "text": "#ffffff",
+    "muted": "#929394",
+    "line": "#3e3f40"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "e8c8452a65efa80943b678f5e60b29bcaf82a80a18271def2419b4b3a3f58178",
+    "bytes": 444840,
+    "width": 1260,
+    "height": 720
+  }
+}

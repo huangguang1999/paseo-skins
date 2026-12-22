@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "cyber-mech-skyhaven",
+  "version": "1.0.1",
+  "name": "浮城机甲 · Skyhaven Mech",
+  "description": "在云端构建未来。 DreamSkin 原主题包适配，保留原背景图。",
+  "image": "cyber-mech-skyhaven.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.74,
+    "focusY": 0.48,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#080f1d",
+    "panel": "#0a111f",
+    "panelAlt": "#141d32",
+    "accent": "#59a7ff",
+    "glow": "#f0b46c",
+    "text": "#eef5ff",
+    "muted": "#9aaac2",
+    "line": "#45607f"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "e90247bfd1ef1c7fc4a38a8a1f3047c79241746b59d957500f3fecb85d9198fb",
+    "bytes": 6200310,
+    "width": 2560,
+    "height": 1440
+  }
+}

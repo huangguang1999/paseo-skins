@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "eat-boss",
+  "version": "0.1.0",
+  "name": "中餐馆-商界大佬",
+  "description": "由 DreamSkin 社区主题「中餐馆-商界大佬」适配，保留原背景图。",
+  "image": "eat-boss.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.37,
+    "focusY": 0.51,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.72,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#231f1a",
+    "panel": "#201d1b",
+    "panelAlt": "#2e2926",
+    "accent": "#ca6a15",
+    "glow": "#d78f50",
+    "text": "#f1efee",
+    "muted": "#afadac",
+    "line": "#413f3d"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "15454e61ec839a5650573b09f90f59ef6d9e57bb4232b74fe1099bb5fb6d009c",
+    "bytes": 2533362,
+    "width": 2362,
+    "height": 1331
+  }
+}

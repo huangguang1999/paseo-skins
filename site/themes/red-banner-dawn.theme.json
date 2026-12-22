@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "red-banner-dawn",
+  "version": "1.0.0",
+  "name": "赤旗·逐光",
+  "description": "由 DreamSkin 社区主题「赤旗·逐光」适配，保留原背景图。",
+  "image": "red-banner-dawn.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.46,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#191619",
+    "panel": "#281D20",
+    "panelAlt": "#35252A",
+    "accent": "#C53B30",
+    "glow": "#FFE0A0",
+    "text": "#FFF2DD",
+    "muted": "#D7C2B2",
+    "line": "#76524B"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "ca9b7bb08304299cf12986c3e1d026debee055a24e2be2e7cf3d8aba1f06bd79",
+    "bytes": 2232350,
+    "width": 1672,
+    "height": 941
+  }
+}

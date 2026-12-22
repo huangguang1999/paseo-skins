@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "green-meadow",
+  "version": "0.1.0",
+  "name": "Green Meadow",
+  "description": "由 DreamSkin 社区主题「Green Meadow」适配，保留原背景图。",
+  "image": "green-meadow.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.42,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#163021",
+    "panel": "#1E392A",
+    "panelAlt": "#2B4A36",
+    "accent": "#A8E06F",
+    "glow": "#E9F9DE",
+    "text": "#F4F8F1",
+    "muted": "#B5C5B8",
+    "line": "#486151"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "237b257267d8950490231b947a8a5b7f739682bc658e1951ee726b871e28388b",
+    "bytes": 4332511,
+    "width": 2559,
+    "height": 1441
+  }
+}

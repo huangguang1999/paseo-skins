@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "chatgpt-dragon",
+  "version": "0.1.1",
+  "name": "Silver-White Dragon Girl",
+  "description": "由 DreamSkin 社区主题「Silver-White Dragon Girl」适配，保留原背景图。",
+  "image": "chatgpt-dragon.png",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.72,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#f6f6f6",
+    "panel": "#fefefe",
+    "panelAlt": "#e9e9ea",
+    "accent": "#b56bb5",
+    "glow": "#885088",
+    "text": "#1c1c1d",
+    "muted": "#696969",
+    "line": "#d3d3d3"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "aa60483a0bb5c3f6e4064a46475cf78bd79e885b2b4a1d2df361828bdad93d89",
+    "bytes": 2120365,
+    "width": 1672,
+    "height": 941
+  }
+}

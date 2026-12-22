@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "20260827200838-88-57",
+  "version": "0.1.0",
+  "name": "春日乐翻天",
+  "description": "由 DreamSkin 社区主题「春日乐翻天」适配，保留原背景图。",
+  "image": "20260827200838-88-57.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#121414",
+    "panel": "#1c1e1e",
+    "panelAlt": "#282c2b",
+    "accent": "#659911",
+    "glow": "#8cb34d",
+    "text": "#eff1f0",
+    "muted": "#929494",
+    "line": "#3e4040"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "ca0d618bff21f4fdf8036c0930ed9bbfc281917b2fa9c2feadd8d22b2f6085eb",
+    "bytes": 6117024,
+    "width": 2912,
+    "height": 1632
+  }
+}

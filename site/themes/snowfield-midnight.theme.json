@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "snowfield-midnight",
+  "version": "0.1.2",
+  "name": "雪域静夜",
+  "description": "由 DreamSkin 社区主题「雪域静夜」适配，保留原背景图。",
+  "image": "snowfield-midnight.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.56,
+    "focusY": 0.53,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#181818",
+    "panel": "#282828",
+    "panelAlt": "#2d2d2d",
+    "accent": "#ffffff",
+    "glow": "#f2f2f2",
+    "text": "#ffffff",
+    "muted": "rgba(255, 255, 255, .498)",
+    "line": "rgba(255, 255, 255, .157)"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "09a9859d8896a04f3d455e171950665215925862692fab61766fc4afe9fcc9e1",
+    "bytes": 469186,
+    "width": 3964,
+    "height": 2000
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "starlit-crescent",
+  "version": "1.0.0",
+  "name": "星轨新月",
+  "description": "让思绪穿过漫天星痕。 DreamSkin 原主题包适配，保留原背景图。",
+  "image": "starlit-crescent.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.33,
+    "focusY": 0.45,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#050b24",
+    "panel": "rgba(8, 18, 53, 0.80)",
+    "panelAlt": "#0b1740",
+    "accent": "#b9d5ff",
+    "glow": "#8ec9ff",
+    "text": "#f0f5ff",
+    "muted": "#94a7ce",
+    "line": "rgba(185, 213, 255, 0.28)"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "3df0a47e99099586bf4f17e0dd1485f6c0fdde84e9f6be6f3042496c2327ac63",
+    "bytes": 1557293,
+    "width": 3840,
+    "height": 2160
+  }
+}

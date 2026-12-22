@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "202609010931",
+  "version": "0.1.0",
+  "name": "伊蕾娜",
+  "description": "由 DreamSkin 社区主题「伊蕾娜」适配，保留原背景图。",
+  "image": "202609010931.png",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.44,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#ffffff",
+    "panel": "#ffffff",
+    "panelAlt": "#ffffff",
+    "accent": "#9ec2ff",
+    "glow": "#ccdfff",
+    "text": "#000000",
+    "muted": "#ffffff",
+    "line": "#ffffff"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "7b5f58bc71ff604f3e26ac83d76a1b132e1bd1e506458346a5fbbee707ebc65c",
+    "bytes": 4522134,
+    "width": 2720,
+    "height": 1536
+  }
+}

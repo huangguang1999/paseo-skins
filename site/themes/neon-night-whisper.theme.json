@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "neon-night-whisper",
+  "version": "0.1.1",
+  "name": "霓光夜语",
+  "description": "让霓光的安静，陪你走进深夜。 DreamSkin 原主题包适配，保留原背景图。",
+  "image": "neon-night-whisper.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.75,
+    "focusY": 0.39,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#050817",
+    "panel": "#0B1328",
+    "panelAlt": "#11213D",
+    "accent": "#72C7F0",
+    "glow": "#153A5B",
+    "text": "#EAF6FF",
+    "muted": "#9BB3C8",
+    "line": "#254B70"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "c1f2500c841e399df68a4337666156ed212b1a14e6b73c39a17e48a1413f5dcd",
+    "bytes": 5412088,
+    "width": 3280,
+    "height": 2160
+  }
+}

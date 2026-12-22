@@ -47,9 +47,10 @@ npm run create -- \
 ```bash
 npm run import:dreamskin-themes -- \
   --metadata /absolute/path/to/metadata.json \
-  --packages /absolute/path/to/source-packages
+  --packages /absolute/path/to/source-packages \
+  --limit 259
 ```
 
-导入器要求 `total` 与 `items.length` 一致、`sort` 为 `popular`、元数据按下载量降序排列，并逐包核对包体大小、原包 SHA-256、内部文件哈希与图片元数据。重复 slug 会加上稳定的源版本后缀，不能覆盖已有主题。它只发布原背景图和新生成的 Theme v2 清单，不发布上游 `theme.css` 或脚本；同时从机器真值重建来源清单。原始 ZIP 不得提交到仓库；导入后必须运行 `npm run release:check` 并完成桌面端、390 px 和真实下载验收。
+导入器要求 `total` 与 `items.length` 一致、`sort` 为 `popular`、元数据按下载量降序排列，并逐包核对包体大小、原包 SHA-256、内部文件哈希与图片元数据。元数据必须是完整榜单；`--limit` 只决定发布前多少套，目录会同时记录源站总数 `source.total` 和收录数 `source.included`，原始 ZIP 也只需准备这些主题。全量原图超过 GitHub Pages 1 GB 上限时必须设置 `--limit`。上次已发布的源版本沿用原 Paseo ID；新增主题的重复 slug 会加上稳定的源版本后缀，不能覆盖已有主题。它只发布原背景图和新生成的 Theme v2 清单，不发布上游 `theme.css` 或脚本；同时从机器真值重建来源清单。原始 ZIP 不得提交到仓库；导入后必须运行 `npm run release:check` 并完成桌面端、390 px 和真实下载验收。
 
 公开投稿可以直接使用 GitHub 的 **Theme submission** Issue 模板；代码 Pull Request 请说明改动目标、风险、验证证据和恢复方式。不要顺手重构无关代码。

@@ -112,7 +112,8 @@ test("popular gallery is login-free and Studio controls are accessible without n
   assert.match(galleryHtml, /<h1 id="community-title">社区主题/);
   assert.doesNotMatch(galleryHtml, /community-hero/);
   assert.match(galleryHtml, /id="community-count"/);
-  assert.match(galleryHtml, /完整热门榜/);
+  assert.match(galleryHtml, /热门榜/);
+  assert.match(galleryScript, /清单快照/, "the gallery should state the snapshot date and source collection size");
   assert.doesNotMatch(galleryHtml, /30 款|前 30/);
   assert.match(galleryHtml, /id="community-sort-tabs"/);
   assert.match(galleryHtml, /id="community-page-jump"/);

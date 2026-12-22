@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "r-c",
+  "version": "0.1.0",
+  "name": "R C",
+  "description": "由 DreamSkin 社区主题「R C」适配，保留原背景图。",
+  "image": "r-c.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.85,
+    "focusY": 0.42,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#0e0c0a",
+    "panel": "#1a1512",
+    "panelAlt": "#261f1a",
+    "accent": "#d4af6a",
+    "glow": "#f0ddc4",
+    "text": "#f4efe8",
+    "muted": "#a89a8c",
+    "line": "#3d342c"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "bbb3e3e0cb161b7aed95e58660557860a0bbc13a569e22de56e9320c0e2de156",
+    "bytes": 1042781,
+    "width": 1920,
+    "height": 1080
+  }
+}

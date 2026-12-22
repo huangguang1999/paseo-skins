@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "gojo-static-studio",
+  "version": "1.2.0",
+  "name": "五条悟静态主题",
+  "description": "银发蓝眼，静态封面版。 DreamSkin 原主题包适配，保留原背景图。",
+  "image": "gojo-static-studio.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.44,
+    "focusY": 0.44,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#101114",
+    "panel": "#191a20",
+    "panelAlt": "#252732",
+    "accent": "#d5dae4",
+    "glow": "#f8f7fb",
+    "text": "#f3f1f5",
+    "muted": "#b9b4be",
+    "line": "rgba(213, 218, 228, 0.28)"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "6fbd92bf93eba8e0bed269e02fa4fdf2c4518b096ef257604aa5140d4321988b",
+    "bytes": 185185,
+    "width": 1920,
+    "height": 1080
+  }
+}

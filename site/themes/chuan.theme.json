@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "chuan",
+  "version": "0.1.0",
+  "name": "chuan",
+  "description": "由 DreamSkin 社区主题「chuan」适配，保留原背景图。",
+  "image": "chuan.jpg",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.51,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#131313",
+    "panel": "#1d1d1d",
+    "panelAlt": "#2a2a2a",
+    "accent": "#9b664c",
+    "glow": "#b48c79",
+    "text": "#f0f0f0",
+    "muted": "#939393",
+    "line": "#3f3f3f"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "1d7d6e81ca0927a7b3695ad299e4692976eceac91bb2c5348d8e688b9aab5d33",
+    "bytes": 437840,
+    "width": 2000,
+    "height": 1500
+  }
+}

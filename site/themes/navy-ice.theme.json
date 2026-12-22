@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "navy-ice",
+  "version": "0.1.0",
+  "name": "蓝灰夜航 · Navy Ice",
+  "description": "由 DreamSkin 社区主题「蓝灰夜航 · Navy Ice」适配，保留原背景图。",
+  "image": "navy-ice.jpg",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.35,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#12171F",
+    "panel": "#1E242E",
+    "panelAlt": "#2D3746",
+    "accent": "#76C0FF",
+    "glow": "#C2E6FF",
+    "text": "#FAFAFF",
+    "muted": "#fcfcfc",
+    "line": "#383A4A"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "7e8f69cd3bf10615d8064e5f33861fd793f978957cebc56dfd40fae5337a358a",
+    "bytes": 778077,
+    "width": 3483,
+    "height": 2013
+  }
+}

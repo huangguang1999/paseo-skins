@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "ran-mori-detective",
+  "version": "0.1.0",
+  "name": "工藤 · 毛利兰",
+  "description": "在谜题与樱花之间，守护每一个重要的人。 DreamSkin 原主题包适配，保留原背景图。",
+  "image": "ran-mori-detective.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.07,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#363535",
+    "panel": "#3e3838",
+    "panelAlt": "#2a2a2a",
+    "accent": "#4278a1",
+    "glow": "#719ab9",
+    "text": "#f0f0f0",
+    "muted": "#939393",
+    "line": "#3f3f3f"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "10f71e81416f00307e20a9b41ae1cba2a2ed6056d58d7950dd8c8f331298e1f6",
+    "bytes": 1860811,
+    "width": 5000,
+    "height": 2810
+  }
+}

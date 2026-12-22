@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "copy-bb66c167",
+  "version": "0.1.3",
+  "name": "黑",
+  "description": "由 DreamSkin 社区主题「黑」适配，保留原背景图。",
+  "image": "copy-bb66c167.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#292929",
+    "panel": "#221b36",
+    "panelAlt": "#221b36",
+    "accent": "#b089d7",
+    "glow": "#e175ff",
+    "text": "#e3c7ff",
+    "muted": "#bababa",
+    "line": "#a67fcc"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "d09111f491fda515efcc79703e180aeb45b54a83fbf702cf518910b967edca4b",
+    "bytes": 1240176,
+    "width": 6000,
+    "height": 4000
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "snow-night-homeward",
+  "version": "1.0.0",
+  "name": "雪夜·归途",
+  "description": "让想法，慢慢落地。 DreamSkin 原主题包适配，保留原背景图。",
+  "image": "snow-night-homeward.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "rgba(5, 12, 28, 0)",
+    "panel": "rgba(12, 25, 46, 0)",
+    "panelAlt": "rgba(34, 58, 86, 0)",
+    "accent": "#946030",
+    "glow": "#f0bf79",
+    "text": "#f3f6ff",
+    "muted": "#d3deef",
+    "line": "rgba(211, 222, 239, 0)"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "7b4a9a1158e06d13308d3d5061a4b1f11163883c9261a59a9bc49a3f1ced4543",
+    "bytes": 3129306,
+    "width": 7500,
+    "height": 5000
+  }
+}

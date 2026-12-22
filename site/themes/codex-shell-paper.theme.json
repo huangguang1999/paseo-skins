@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "codex-shell-paper",
+  "version": "1.0.0",
+  "name": "纸墨",
+  "description": "研墨已备，从这里落笔 DreamSkin 原主题包适配，保留原背景图。",
+  "image": "codex-shell-paper.webp",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.78,
+    "focusY": 0.6,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#f3eee2",
+    "panel": "#f8f4eb",
+    "panelAlt": "#ebe4d3",
+    "accent": "#b23a2b",
+    "glow": "#8a6116",
+    "text": "#2b2620",
+    "muted": "#6f6553",
+    "line": "rgba(43, 38, 32, .16)"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "6bc7eec4d75c3195b5936c0c42971fffc0501c75dee09197e825637725dfe624",
+    "bytes": 1005604,
+    "width": 2400,
+    "height": 1350
+  }
+}

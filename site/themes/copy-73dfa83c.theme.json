@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "copy-73dfa83c",
+  "version": "0.1.0",
+  "name": "呆猫和淑熊",
+  "description": "由 DreamSkin 社区主题「呆猫和淑熊」适配，保留原背景图。",
+  "image": "copy-73dfa83c.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0,
+    "focusY": 0.44,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#121214",
+    "panel": "#1c1c1f",
+    "panelAlt": "#27272d",
+    "accent": "#696cd2",
+    "glow": "#8f91dd",
+    "text": "#efeff1",
+    "muted": "#929294",
+    "line": "#3e3e40"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "5fcbbd925ccfcf8ea168c3eb0bcff09be29c51951a2396986cd8c6451f11600d",
+    "bytes": 126868,
+    "width": 1280,
+    "height": 765
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "yuebaixingtu",
+  "version": "0.1.0",
+  "name": "月白星图",
+  "description": "由 DreamSkin 社区主题「月白星图」适配，保留原背景图。",
+  "image": "yuebaixingtu.png",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#f6f6f6",
+    "panel": "#fefefe",
+    "panelAlt": "#eae9ea",
+    "accent": "#877bcc",
+    "glow": "#655c99",
+    "text": "#1c1b1d",
+    "muted": "#6a696a",
+    "line": "#d3d3d3"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "2a73d9cb996d0b717fcd0afc01565a738705eab77d83bd89e19227cc24a1ec0c",
+    "bytes": 2220588,
+    "width": 1672,
+    "height": 941
+  }
+}

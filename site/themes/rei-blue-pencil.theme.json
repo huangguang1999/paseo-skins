@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "rei-blue-pencil",
+  "version": "1.0.0",
+  "name": "Rei 蓝铅素描",
+  "description": "让冰蓝色的安静，落在今天的工作台。 DreamSkin 原主题包适配，保留原背景图。",
+  "image": "rei-blue-pencil.png",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.75,
+    "focusY": 0.39,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#F6F1E7",
+    "panel": "#FBF8F1",
+    "panelAlt": "#E8EFF4",
+    "accent": "#69A7D3",
+    "glow": "#E3F1F8",
+    "text": "#2E3B46",
+    "muted": "#748491",
+    "line": "#CDDCE6"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "bc2e0b589020b3820463aff898cbec9895fa260a65d495b2ae2fddc93b0c1005",
+    "bytes": 7482890,
+    "width": 3840,
+    "height": 2160
+  }
+}

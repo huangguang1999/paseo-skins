@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "13432107418576380",
+  "version": "0.1.0",
+  "name": "惆怅",
+  "description": "由 DreamSkin 社区主题「惆怅」适配，保留原背景图。",
+  "image": "13432107418576380.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#131313",
+    "panel": "#1e1d1d",
+    "panelAlt": "#2b2a29",
+    "accent": "#be857b",
+    "glow": "#cea49c",
+    "text": "#f0f0ef",
+    "muted": "#939393",
+    "line": "#3f3f3f"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "5ab35cbcb1bb8f9be654a8dd1ae78d51c3e01b93a86458adc9273fa5bfba63d0",
+    "bytes": 72088,
+    "width": 1918,
+    "height": 1080
+  }
+}

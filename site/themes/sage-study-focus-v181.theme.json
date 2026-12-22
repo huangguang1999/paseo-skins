@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "sage-study-focus-v181",
+  "version": "1.8.1",
+  "name": "松间书房 · Pine Study优化版",
+  "description": "松影入窗，书香伴码 DreamSkin 原主题包适配，保留原背景图。",
+  "image": "sage-study-focus-v181.png",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.9,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "rgba(232, 238, 231, 0.28)",
+    "panel": "#e5ecdf",
+    "panelAlt": "#dfe8da",
+    "accent": "#2f614c",
+    "glow": "#7e5b32",
+    "text": "#293a32",
+    "muted": "#4d6054",
+    "line": "#dbe4d7"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "975af998a562a8373380c4cfd024c623210a5849867e986681e967d9a634f954",
+    "bytes": 1210869,
+    "width": 1536,
+    "height": 864
+  }
+}

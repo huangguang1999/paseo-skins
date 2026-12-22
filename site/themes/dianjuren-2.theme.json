@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "dianjuren-2",
+  "version": "0.1.0",
+  "name": "玛琪玛",
+  "description": "由 DreamSkin 社区主题「玛琪玛」适配，保留原背景图。",
+  "image": "dianjuren-2.png",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.8,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#F9EEDF",
+    "panel": "#FBF2E4",
+    "panelAlt": "#F4E3D4",
+    "accent": "#B83233",
+    "glow": "#FFF8EE",
+    "text": "#3A1515",
+    "muted": "#8A5A50",
+    "line": "#E8D5C2"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "3d610037fc0f14c60182405ebc876368b122a61a908470238c4826654832459e",
+    "bytes": 3084887,
+    "width": 1671,
+    "height": 941
+  }
+}

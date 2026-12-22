@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "xing-xing-ren-v1",
+  "version": "0.0.3",
+  "name": "星星人乐园v1.0",
+  "description": "由 DreamSkin 社区主题「星星人乐园v1.0」适配，保留原背景图。",
+  "image": "xing-xing-ren-v1.jpg",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.44,
+    "focusY": 0.51,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#f7f6f5",
+    "panel": "#fefefe",
+    "panelAlt": "#eceae7",
+    "accent": "#e35c1c",
+    "glow": "#aa4515",
+    "text": "#201d18",
+    "muted": "#6b6a67",
+    "line": "#d5d3d2"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "0dc59b1874e58ff907c5a0900be1555e48c0e870e256c285f19c9bb5c9a1b773",
+    "bytes": 540923,
+    "width": 2560,
+    "height": 1178
+  }
+}

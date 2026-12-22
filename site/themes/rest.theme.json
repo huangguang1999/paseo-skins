@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "rest",
+  "version": "0.1.0",
+  "name": "Estrella",
+  "description": "由 DreamSkin 社区主题「Estrella」适配，保留原背景图。",
+  "image": "rest.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#141313",
+    "panel": "#1e1d1d",
+    "panelAlt": "#2b2a29",
+    "accent": "#cc8b51",
+    "glow": "#d9a87d",
+    "text": "#f0f0ef",
+    "muted": "#949393",
+    "line": "#403f3f"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "04e7e2f7a793c1258c130cee12b50364d2319e18624b61edb4b7cafa17a91845",
+    "bytes": 2886912,
+    "width": 1672,
+    "height": 941
+  }
+}

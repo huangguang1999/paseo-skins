@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "1789046840567",
+  "version": "0.2.4",
+  "name": "初音未来Bonly生日应援",
+  "description": "由 DreamSkin 社区主题「初音未来Bonly生日应援」适配，保留原背景图。",
+  "image": "1789046840567.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#0B1020",
+    "panel": "#111A2C",
+    "panelAlt": "#192640",
+    "accent": "#27D4D6",
+    "glow": "#D7FBFF",
+    "text": "#D2DCE3",
+    "muted": "#9FB1BE",
+    "line": "#29435A"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "9fbb443217cf2e3d5ccbbc6c536df0ca01e7d2dcde2cf871b26e0353841915ca",
+    "bytes": 3702595,
+    "width": 2927,
+    "height": 1500
+  }
+}

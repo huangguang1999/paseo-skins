@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "blue-sky",
+  "version": "0.1.0",
+  "name": "blue-sky",
+  "description": "由 DreamSkin 社区主题「blue-sky」适配，保留原背景图。",
+  "image": "blue-sky.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.72,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#100e0e",
+    "panel": "#111317",
+    "panelAlt": "#272b3a",
+    "accent": "#206aee",
+    "glow": "#588ff2",
+    "text": "#ff9500",
+    "muted": "#929394",
+    "line": "#3e3f40"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "765763a68c6d0e4fee71f6edfac6138cd41caa17a85d42490445ef9ea13c29bb",
+    "bytes": 2011382,
+    "width": 4095,
+    "height": 2160
+  }
+}

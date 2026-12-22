@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "astral-tidev2",
+  "version": "0.1.0",
+  "name": "星潮（v2优化版）",
+  "description": "由 DreamSkin 社区主题「星潮（v2优化版）」适配，保留原背景图。",
+  "image": "astral-tidev2.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.44,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.72,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#29495C",
+    "panel": "#35576A",
+    "panelAlt": "#43697D",
+    "accent": "#F5B66E",
+    "glow": "#FFF5E8",
+    "text": "#F8FBFD",
+    "muted": "#DEE8ED",
+    "line": "#7393A5"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "2bd3c4ecf5905bf88926f200dd51615717ddab8e996422c9c8e4992a8bf075c2",
+    "bytes": 1462236,
+    "width": 2560,
+    "height": 1600
+  }
+}

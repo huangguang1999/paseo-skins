@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "20260825224554-665-8",
+  "version": "0.1.0",
+  "name": "微信图片 20260825224554 665 8",
+  "description": "由 DreamSkin 社区主题「微信图片 20260825224554 665 8」适配，保留原背景图。",
+  "image": "20260825224554-665-8.png",
+  "appearance": "light",
+  "art": {
+    "focusX": 1,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#f5f6f7",
+    "panel": "#fefefe",
+    "panelAlt": "#e7e8ec",
+    "accent": "#5685d5",
+    "glow": "#4164a0",
+    "text": "#191a20",
+    "muted": "#68686c",
+    "line": "#d2d3d5"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "680c69b7bdc01a6dd79b67970d5c6ee5f3c15eca82fe7470386dd85219f0c7b7",
+    "bytes": 1624259,
+    "width": 2559,
+    "height": 1509
+  }
+}

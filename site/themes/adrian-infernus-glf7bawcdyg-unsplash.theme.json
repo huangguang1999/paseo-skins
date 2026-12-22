@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "adrian-infernus-glf7bawcdyg-unsplash",
+  "version": "0.1.0",
+  "name": "adrian infernus GLf7bAwCdYg unsplash",
+  "description": "由 DreamSkin 社区主题「adrian infernus GLf7bAwCdYg unsplash」适配，保留原背景图。",
+  "image": "adrian-infernus-glf7bawcdyg-unsplash.jpg",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#f6f6f7",
+    "panel": "#fefefe",
+    "panelAlt": "#e8e8ea",
+    "accent": "#1379a6",
+    "glow": "#0e5b7d",
+    "text": "#1a1a1e",
+    "muted": "#68686b",
+    "line": "#d3d3d4"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "1a7c0b7d984de7d55db639df9f781c408afadb59f57be5c4fcef0b5ed2fb4d2d",
+    "bytes": 572714,
+    "width": 6109,
+    "height": 4073
+  }
+}

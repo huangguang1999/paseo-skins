@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "ds-whale",
+  "version": "0.1.0",
+  "name": "蓝色大肥鱼",
+  "description": "由 DreamSkin 社区主题「蓝色大肥鱼」适配，保留原背景图。",
+  "image": "ds-whale.png",
+  "appearance": "light",
+  "art": {
+    "focusX": 1,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.72,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#f9fdff",
+    "panel": "#e8f6fc",
+    "panelAlt": "#d4ecfa",
+    "accent": "#1a9cff",
+    "glow": "#dff1f9",
+    "text": "#203847",
+    "muted": "#5f7785",
+    "line": "#78afd0"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "bdf08358aa07620a1a6e595515aa2e33710562edc88afd3bede791bfdde8e474",
+    "bytes": 8379390,
+    "width": 3840,
+    "height": 2160
+  }
+}

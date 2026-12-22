@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "lulubuddy-1",
+  "version": "0.1.2",
+  "name": "噜噜宝宝爱吃瓜",
+  "description": "由 DreamSkin 社区主题「噜噜宝宝爱吃瓜」适配，保留原背景图。",
+  "image": "lulubuddy-1.png",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.76,
+    "focusY": 0.49,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.72,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#fff7dd",
+    "panel": "#fffaf0",
+    "panelAlt": "#f1f4e1",
+    "accent": "#f6b74c",
+    "glow": "#fff4b8",
+    "text": "#2e2b23",
+    "muted": "#7b7468",
+    "line": "#eadfca"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "26049e4969761634bd346839a8219ea662157b142057ece30f66d0510ac7c385",
+    "bytes": 1947081,
+    "width": 2276,
+    "height": 1280
+  }
+}

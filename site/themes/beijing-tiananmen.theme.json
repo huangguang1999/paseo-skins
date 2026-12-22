@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "beijing-tiananmen",
+  "version": "1.0.0",
+  "name": "京华晨光",
+  "description": "由 DreamSkin 社区主题「京华晨光」适配，保留原背景图。",
+  "image": "beijing-tiananmen.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0,
+    "focusY": 0.52,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#171719",
+    "panel": "#211F1D",
+    "panelAlt": "#302B26",
+    "accent": "#A83A30",
+    "glow": "#F3D58B",
+    "text": "#F4EDE2",
+    "muted": "#C4B9A8",
+    "line": "#51463B"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "9d57403c38a70ee69b957bb76c16f42216d694f21e812c3d905899c0b2c66c0b",
+    "bytes": 5158827,
+    "width": 1920,
+    "height": 1080
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "v-stickerbomb",
+  "version": "0.1.0",
+  "name": "动态皮肤V：stickerbomb",
+  "description": "由 DreamSkin 社区主题「动态皮肤V：stickerbomb」适配，保留原背景图。",
+  "image": "v-stickerbomb.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#111315",
+    "panel": "#1b1d20",
+    "panelAlt": "#26292e",
+    "accent": "#32cef0",
+    "glow": "#65daf4",
+    "text": "#eeeff2",
+    "muted": "#919395",
+    "line": "#3d3f41"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "5477607f434096ebc1b125f451c7b504b995e76388e3275dd147a9744c61cb25",
+    "bytes": 795324,
+    "width": 1836,
+    "height": 903
+  }
+}

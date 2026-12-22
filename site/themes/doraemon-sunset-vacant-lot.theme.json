@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "doraemon-sunset-vacant-lot",
+  "version": "1.0.0",
+  "name": "哆啦A梦·黄昏空地",
+  "description": "太阳落下以前，再安静地坐一会儿。 DreamSkin 原主题包适配，保留原背景图。",
+  "image": "doraemon-sunset-vacant-lot.png",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.84,
+    "focusY": 0.48,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#F0D9C6",
+    "panel": "#FFF7ED",
+    "panelAlt": "#E7D2C1",
+    "accent": "#B65F3B",
+    "glow": "#E5A33C",
+    "text": "#4A3432",
+    "muted": "#786562",
+    "line": "rgba(182, 95, 59, 0.24)"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "67e7b1bfc50ae5eef8b56c90e114d0477a664f2c21c80ae3a97b25c561a8a25f",
+    "bytes": 2101993,
+    "width": 1672,
+    "height": 941
+  }
+}

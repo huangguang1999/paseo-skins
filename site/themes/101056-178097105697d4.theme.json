@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "101056-178097105697d4",
+  "version": "1.0.0",
+  "name": "白狐狸小姐姐",
+  "description": "由 DreamSkin 社区主题「白狐狸小姐姐」适配，保留原背景图。",
+  "image": "101056-178097105697d4.jpg",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "rgba(255,184,184,0.1)",
+    "panel": "rgba(217,217,217,0.5)",
+    "panelAlt": "#e9e9e9",
+    "accent": "#6e86b8",
+    "glow": "#53658a",
+    "text": "#1c1c1c",
+    "muted": "#696969",
+    "line": "#d3d3d3"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "a7465f20f6acf7d8ebd1a8b7358d86265de53659d98e3e3d505e6be236e68b70",
+    "bytes": 134524,
+    "width": 850,
+    "height": 356
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "codex-shell-grove",
+  "version": "1.0.0",
+  "name": "青林",
+  "description": "风过林间，念头渐渐清明 DreamSkin 原主题包适配，保留原背景图。",
+  "image": "codex-shell-grove.jpg",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.7,
+    "focusY": 0.55,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#eef0e6",
+    "panel": "#faf8f0",
+    "panelAlt": "#f5f2e8",
+    "accent": "#2f5a43",
+    "glow": "#7f6219",
+    "text": "#1f2b24",
+    "muted": "#5c695f",
+    "line": "rgba(31, 43, 36, .11)"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "ade916ff110dfc11a87782cf12380315cf40fe51a3f1ebd75136fe27cfe77a85",
+    "bytes": 953079,
+    "width": 2400,
+    "height": 1350
+  }
+}

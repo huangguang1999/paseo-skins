@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "eris-sunset",
+  "version": "0.2.1",
+  "name": "艾莉丝夕照v2.0",
+  "description": "日落之后，冒险继续。 DreamSkin 原主题包适配，保留原背景图。",
+  "image": "eris-sunset.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.74,
+    "focusY": 0.43,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#1B1316",
+    "panel": "#281C20",
+    "panelAlt": "#38252A",
+    "accent": "#F5BB67",
+    "glow": "#FFE5BD",
+    "text": "#FFF3E4",
+    "muted": "#D2B9AF",
+    "line": "#765449"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "38e51dbc033349e0623cde01ab97f27183b18d249ee7464ee63cbb1333971070",
+    "bytes": 601157,
+    "width": 2560,
+    "height": 1440
+  }
+}

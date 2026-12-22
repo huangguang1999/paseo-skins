@@ -31,16 +31,22 @@ function normalizeIdentifier(value) {
   return identifier;
 }
 
-export function resolveDreamSkinThemeIdentifiers(sourceItems) {
-  const baseIdentifiers = sourceItems.map((sourceItem) =>
-    normalizeIdentifier(sourceItem.slug ?? sourceItem.themeId ?? sourceItem.id),
+// previousIdentifiers maps a DreamSkin version id to the Paseo id it was published under before.
+// Reusing it keeps copied `apply <id>` commands and persisted theme URLs stable across snapshots.
+export function resolveDreamSkinThemeIdentifiers(sourceItems, previousIdentifiers = new Map()) {
+  const retainedIdentifiers = sourceItems.map((sourceItem) => {
+    const identifier = previousIdentifiers.get(sourceItem.id);
+    return identifier === undefined ? null : normalizeIdentifier(identifier);
+  });
+  const baseIdentifiers = sourceItems.map((sourceItem, index) =>
+    retainedIdentifiers[index] ?? normalizeIdentifier(sourceItem.slug ?? sourceItem.themeId ?? sourceItem.id),
   );
   const identifierCounts = new Map();
   for (const identifier of baseIdentifiers) {
     identifierCounts.set(identifier, (identifierCounts.get(identifier) ?? 0) + 1);
   }
   const identifiers = baseIdentifiers.map((baseIdentifier, index) => {
-    if (identifierCounts.get(baseIdentifier) === 1) return baseIdentifier;
+    if (retainedIdentifiers[index] || identifierCounts.get(baseIdentifier) === 1) return baseIdentifier;
     const sourceVersionIdentifier = String(sourceItems[index].id ?? "");
     const suffix = sourceVersionIdentifier.match(/^ver_([a-z0-9]+)$/i)?.[1]?.slice(0, 8);
     if (!suffix) {

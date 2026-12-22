@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "lucia",
+  "version": "0.1.0",
+  "name": "下雨天，一个人 露西亚4K高清壁纸",
+  "description": "由 DreamSkin 社区主题「下雨天，一个人 露西亚4K高清壁纸」适配，保留原背景图。",
+  "image": "lucia.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.72,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#131313",
+    "panel": "#1d1d1d",
+    "panelAlt": "#2a2a2a",
+    "accent": "#737373",
+    "glow": "#969696",
+    "text": "#f0f0f0",
+    "muted": "#939393",
+    "line": "#3f3f3f"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "d4c0cf548b4e2211f7f4914359a3ad2f0925da76ba6c86d9c7da6b3d2ef63182",
+    "bytes": 2489764,
+    "width": 3840,
+    "height": 2160
+  }
+}

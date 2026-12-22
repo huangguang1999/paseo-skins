@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "t-re-e",
+  "version": "0.1.0",
+  "name": "草原、树、蓝天  Grassland Trees And Blue Sky",
+  "description": "由 DreamSkin 社区主题「草原、树、蓝天  Grassland Trees And Blue Sky」适配，保留原背景图。",
+  "image": "t-re-e.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0,
+    "focusY": 0,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#121414",
+    "panel": "#1c1e1e",
+    "panelAlt": "#282c2b",
+    "accent": "#4b94af",
+    "glow": "#78afc3",
+    "text": "#eff0f0",
+    "muted": "#929494",
+    "line": "#3e4040"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "b94e121e07da632814ac6f8704aeb7dd03c720c44ab26fb7d0a19f5877dbe01f",
+    "bytes": 3279367,
+    "width": 4484,
+    "height": 2522
+  }
+}

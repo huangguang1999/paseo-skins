@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "star-sea-concerto-transparent",
+  "version": "1.0.0",
+  "name": "星海协奏",
+  "description": "在星海之间，让想法落成作品。 DreamSkin 原主题包适配，保留原背景图。",
+  "image": "star-sea-concerto-transparent.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.38,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "rgba(7, 26, 43, 0.16)",
+    "panel": "rgba(16, 44, 64, 0.32)",
+    "panelAlt": "rgba(22, 53, 74, 0.38)",
+    "accent": "#e9c590",
+    "glow": "#4d88ad",
+    "text": "#f3f5f4",
+    "muted": "#b1c7d5",
+    "line": "rgba(233, 197, 144, 0.16)"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "90820056ce394e9ee93042ffe7b5c4497027d5eb84a943ca354785a27d9ca093",
+    "bytes": 8382637,
+    "width": 7680,
+    "height": 4320
+  }
+}

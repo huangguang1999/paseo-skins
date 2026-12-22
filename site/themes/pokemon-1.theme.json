@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "pokemon-1",
+  "version": "0.1.0",
+  "name": "Pokemon 世界",
+  "description": "由 DreamSkin 社区主题「Pokemon 世界」适配，保留原背景图。",
+  "image": "pokemon-1.jpg",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#66c9d6",
+    "panel": "#e0ffff",
+    "panelAlt": "#d7e9ef",
+    "accent": "#257ae2",
+    "glow": "#5c9be9",
+    "text": "#000000",
+    "muted": "#929494",
+    "line": "#3e4040"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "8fce25c2b3b7a57ac44cc313a7da28f08b7cab6205feb52d78ace04bee0cb007",
+    "bytes": 105198,
+    "width": 960,
+    "height": 540
+  }
+}

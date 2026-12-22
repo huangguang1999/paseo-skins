@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "milky-way",
+  "version": "0.1.0",
+  "name": "银河 Milky Way",
+  "description": "由 DreamSkin 社区主题「银河 Milky Way」适配，保留原背景图。",
+  "image": "milky-way.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.67,
+    "focusY": 0.71,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#131314",
+    "panel": "#1d1d1e",
+    "panelAlt": "#29292b",
+    "accent": "#7a65b3",
+    "glow": "#9b8cc6",
+    "text": "#efeff0",
+    "muted": "#939394",
+    "line": "#3f3f40"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "f2084edb518161876f7573c7a6eb6c86c65351e751f3d2e38c67f393c7cbdcd3",
+    "bytes": 2260171,
+    "width": 3426,
+    "height": 1927
+  }
+}

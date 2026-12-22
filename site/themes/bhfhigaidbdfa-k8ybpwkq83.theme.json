@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "bhfhigaidbdfa-k8ybpwkq83",
+  "version": "0.1.2",
+  "name": "你的名字",
+  "description": "由 DreamSkin 社区主题「你的名字」适配，保留原背景图。",
+  "image": "bhfhigaidbdfa-k8ybpwkq83.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.52,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#121314",
+    "panel": "#1c1d1f",
+    "panelAlt": "#272a2d",
+    "accent": "#a9b9ef",
+    "glow": "#7d98be",
+    "text": "#ffffff",
+    "muted": "#929394",
+    "line": "#3e3f40"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "56cecbc42985e37a6f4628e12c45c2bdbcc257279976fbc72fc59e26966e3fb8",
+    "bytes": 491641,
+    "width": 1256,
+    "height": 707
+  }
+}

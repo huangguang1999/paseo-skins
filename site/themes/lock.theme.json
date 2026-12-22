@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "lock",
+  "version": "0.1.1",
+  "name": "lock",
+  "description": "由 DreamSkin 社区主题「lock」适配，保留原背景图。",
+  "image": "lock.png",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#f6f6f6",
+    "panel": "#fefefe",
+    "panelAlt": "#e9e9ea",
+    "accent": "#6372b2",
+    "glow": "#4a5686",
+    "text": "#1b1b1d",
+    "muted": "#69696a",
+    "line": "#d3d3d3"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "1e74a8e3cc34ca2eb37974c222f602bf177c0a0a1092c2941adfa39338b8bcd0",
+    "bytes": 2179089,
+    "width": 2048,
+    "height": 1176
+  }
+}

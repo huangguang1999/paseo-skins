@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "ultra-instinct",
+  "version": "1.0.0",
+  "name": "自在极意功",
+  "description": "由 DreamSkin 社区主题「自在极意功」适配，保留原背景图。",
+  "image": "ultra-instinct.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#131214",
+    "panel": "#1d1d1e",
+    "panelAlt": "#29292b",
+    "accent": "#6d73ce",
+    "glow": "#9296da",
+    "text": "#efeff0",
+    "muted": "#939294",
+    "line": "#3f3e40"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "3eb5c4b78f27719c614e89cf900c86ac1de11cf94e5a25fc94822bf34b82be80",
+    "bytes": 2191232,
+    "width": 1672,
+    "height": 941
+  }
+}

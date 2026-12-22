@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "gptastra",
+  "version": "0.2.0",
+  "name": "GPTASTRA「星璃紫晶」",
+  "description": "由 DreamSkin 社区主题「GPTASTRA「星璃紫晶」」适配，保留原背景图。",
+  "image": "gptastra.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#171521",
+    "panel": "#211D2D",
+    "panelAlt": "rgba(43, 38, 58, 0.48)",
+    "accent": "#A99AF5",
+    "glow": "#E7DFFF",
+    "text": "#F4F0FF",
+    "muted": "#AAA2B8",
+    "line": "#625A75"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "f0ac5e8edaa10889795461e1ebec025f2849d2ba3e57c2ce040a6eefd02c5cec",
+    "bytes": 2647632,
+    "width": 1672,
+    "height": 941
+  }
+}

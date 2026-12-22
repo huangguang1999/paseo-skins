@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "moonlit-white-dragon",
+  "version": "0.1.0",
+  "name": "月下白龙",
+  "description": "由 DreamSkin 社区主题「月下白龙」适配，保留原背景图。",
+  "image": "moonlit-white-dragon.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.78,
+    "focusY": 0.34,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#101425",
+    "panel": "#1B2036",
+    "panelAlt": "#242A43",
+    "accent": "#9E91EE",
+    "glow": "#CDC5FF",
+    "text": "#F1EFFB",
+    "muted": "#AFB4CD",
+    "line": "#3C4361"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "6959eafce7e54ffeeb6c33a461612b2f6bd4934c984ced8885ae011b738aa0e4",
+    "bytes": 1886234,
+    "width": 1672,
+    "height": 941
+  }
+}

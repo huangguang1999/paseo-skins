@@ -2,7 +2,7 @@
   "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
   "schemaVersion": 2,
   "id": "ultron",
-  "version": "0.2.0",
+  "version": "0.2.2",
   "name": "奥创（Ultron）",
   "description": "说出来，我来做。 DreamSkin 原主题包适配，保留原背景图。",
   "image": "ultron.jpg",

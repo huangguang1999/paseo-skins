@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "11563",
+  "version": "0.1.0",
+  "name": "金克丝蓝色主题",
+  "description": "由 DreamSkin 社区主题「金克丝蓝色主题」适配，保留原背景图。",
+  "image": "11563.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#314c76",
+    "panel": "#142548",
+    "panelAlt": "#142548",
+    "accent": "#538ecb",
+    "glow": "#7eaad8",
+    "text": "#ffffff",
+    "muted": "#929394",
+    "line": "#3e3f40"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "3cb732064f27b081e94a11ceaffe7bd807e49bf6a2448246a2986f5567590c0f",
+    "bytes": 3014331,
+    "width": 2732,
+    "height": 2048
+  }
+}

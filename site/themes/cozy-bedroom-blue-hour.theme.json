@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "cozy-bedroom-blue-hour",
+  "version": "1.0.0",
+  "name": "暖夜·窗边微光",
+  "description": "由 DreamSkin 社区主题「暖夜·窗边微光」适配，保留原背景图。",
+  "image": "cozy-bedroom-blue-hour.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.75,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#17151A",
+    "panel": "#221F24",
+    "panelAlt": "#302B30",
+    "accent": "#B98864",
+    "glow": "#EBC49E",
+    "text": "#F5EFE8",
+    "muted": "#C7BBAF",
+    "line": "#514A4B"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "2427bd74948f637834edfe85036f7a68debedc23b6f648e0c7950ec787680958",
+    "bytes": 2069367,
+    "width": 1920,
+    "height": 1080
+  }
+}

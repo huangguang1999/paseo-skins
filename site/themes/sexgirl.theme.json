@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "sexgirl",
+  "version": "0.1.0",
+  "name": "sexgirl",
+  "description": "由 DreamSkin 社区主题「sexgirl」适配，保留原背景图。",
+  "image": "sexgirl.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#141313",
+    "panel": "#1e1d1d",
+    "panelAlt": "#2b292a",
+    "accent": "#b3646c",
+    "glow": "#c68b91",
+    "text": "#f0eff0",
+    "muted": "#949393",
+    "line": "#403f3f"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "1567e7c5de0d386e135d8b2c2ed7d91983d61f48c04210fe7c8e5af89b83e28e",
+    "bytes": 307344,
+    "width": 1783,
+    "height": 1189
+  }
+}

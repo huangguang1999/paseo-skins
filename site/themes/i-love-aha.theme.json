@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "i-love-aha",
+  "version": "0.1.0",
+  "name": "海风午睡",
+  "description": "由 DreamSkin 社区主题「海风午睡」适配，保留原背景图。",
+  "image": "i-love-aha.png",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.12,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#f7f6f5",
+    "panel": "#fefefe",
+    "panelAlt": "#ebeae8",
+    "accent": "#1c8fc5",
+    "glow": "#156b94",
+    "text": "#1e1d1a",
+    "muted": "#6a6a68",
+    "line": "#d4d3d2"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "ce34280b45e3933e5cac82a211d0cae1d5b942f7d398ef0e6942126088ce4aeb",
+    "bytes": 505972,
+    "width": 1080,
+    "height": 608
+  }
+}

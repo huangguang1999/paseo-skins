@@ -101,3 +101,21 @@ test("DreamSkin identifiers remain stable when popular themes reuse a slug", () 
   assert.deepEqual(identifiers, ["unique-theme", "1-aaaaaaaa", "1-bbbbbbbb"]);
   assert.equal(new Set(identifiers).size, identifiers.length);
 });
+
+test("DreamSkin identifiers stay stable for versions published in an earlier snapshot", () => {
+  const previousIdentifiers = new Map([
+    ["ver_aaaaaaaa11111111", "1-aaaaaaaa"],
+    ["ver_cccccccc33333333", "ultron"],
+  ]);
+  const identifiers = resolveDreamSkinThemeIdentifiers([
+    { id: "ver_aaaaaaaa11111111", slug: "1" },
+    { id: "ver_dddddddd44444444", slug: "1-aaaaaaaa" },
+    { id: "ver_eeeeeeee55555555", slug: "ultron" },
+  ], previousIdentifiers);
+
+  assert.deepEqual(
+    identifiers,
+    ["1-aaaaaaaa", "1-aaaaaaaa-dddddddd", "ultron"],
+    "a retained version keeps its old id even when its slug is no longer duplicated, and new versions never take it",
+  );
+});

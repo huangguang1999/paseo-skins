@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "prts-arknights",
+  "version": "3.1.0",
+  "name": "PRTS",
+  "description": "......不准忘记我 DreamSkin 原主题包适配，保留原背景图。",
+  "image": "prts-arknights.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#131314",
+    "panel": "#1d1d1e",
+    "panelAlt": "#292a2b",
+    "accent": "#D8B8FF",
+    "glow": "#E8D8FF",
+    "text": "#eff0f0",
+    "muted": "#939394",
+    "line": "#3f3f40"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "2d0d6d7975b2d9f76515e26fcbe186088c01a1faec18a3473080591531880211",
+    "bytes": 4335291,
+    "width": 3200,
+    "height": 1800
+  }
+}

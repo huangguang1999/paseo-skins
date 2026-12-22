@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "spider-man-brand-new-day",
+  "version": "0.1.0",
+  "name": "蜘蛛侠 · 崭新之日",
+  "description": "由 DreamSkin 社区主题「蜘蛛侠 · 崭新之日」适配，保留原背景图。",
+  "image": "spider-man-brand-new-day.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.68,
+    "focusY": 0.45,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#061A22",
+    "panel": "#0A2630",
+    "panelAlt": "#123B46",
+    "accent": "#D83445",
+    "glow": "#F2C96B",
+    "text": "#F3F7F8",
+    "muted": "#AFC4C8",
+    "line": "#285563"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "e74611b39734bf629a7233f897f05d24e7277088f884582a98ecdb643d2f5db1",
+    "bytes": 2803127,
+    "width": 3840,
+    "height": 2160
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "xiake-01",
+  "version": "0.1.0",
+  "name": "剑起少年气",
+  "description": "由 DreamSkin 社区主题「剑起少年气」适配，保留原背景图。",
+  "image": "xiake-01.png",
+  "appearance": "light",
+  "art": {
+    "focusX": 0,
+    "focusY": 0.43,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#f6f6f6",
+    "panel": "#fefefe",
+    "panelAlt": "#eaeae9",
+    "accent": "#b67a2b",
+    "glow": "#895c20",
+    "text": "#1d1c1b",
+    "muted": "#696969",
+    "line": "#d3d3d3"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "de64ff14097274de5b1c9797867f344f8606d1055a58f13f0259247a6081422c",
+    "bytes": 2461075,
+    "width": 1672,
+    "height": 941
+  }
+}

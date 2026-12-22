@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "silver-morning",
+  "version": "0.1.0",
+  "name": "魔女之女伊蕾娜（v2优化版）",
+  "description": "由 DreamSkin 社区主题「魔女之女伊蕾娜（v2优化版）」适配，保留原背景图。",
+  "image": "silver-morning.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.56,
+    "focusY": 0.44,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.72,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#33495E",
+    "panel": "#3B556B",
+    "panelAlt": "#425D73",
+    "accent": "#83D4FF",
+    "glow": "#F4FBFF",
+    "text": "#F7FBFF",
+    "muted": "#D8E3EB",
+    "line": "#7895AA"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "40ec8610eebc2a54d2efbd0dd084ea6dc37be90332ed125685bf8a1a4e264733",
+    "bytes": 249815,
+    "width": 2560,
+    "height": 1600
+  }
+}

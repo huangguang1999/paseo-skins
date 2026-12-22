@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "tethys-terminal",
+  "version": "2.3.0",
+  "name": "Tethys Terminal / Shorekeeper",
+  "description": "Calm glass over the Tethys horizon. DreamSkin 原主题包适配，保留原背景图。",
+  "image": "tethys-terminal.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.8,
+    "focusY": 0.44,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "rgba(8, 14, 20, 0.05)",
+    "panel": "rgba(14, 20, 26, 0.30)",
+    "panelAlt": "rgba(20, 28, 36, 0.38)",
+    "accent": "#D7F2FB",
+    "glow": "#C8ECF6",
+    "text": "#FFFFFF",
+    "muted": "#D2DCE1",
+    "line": "rgba(232, 244, 249, 0.06)"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "c62fe812fe32b1bc37e94e641d77ab004f2011944c552b0513fbab224459bd41",
+    "bytes": 2000579,
+    "width": 1672,
+    "height": 941
+  }
+}

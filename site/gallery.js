@@ -13,6 +13,7 @@ const SORTS = new Set(["newest", "popular", "creator"]);
 const searchParameters = new URLSearchParams(location.search);
 const state = {
   catalog: [],
+  source: null,
   manifests: new Map(),
   page: Math.max(1, Number.parseInt(searchParameters.get("page") ?? "1", 10) || 1),
   renderRevision: 0,
@@ -38,6 +39,22 @@ const elements = {
 function formatBytes(bytes) {
   if (bytes < 1024 * 1024) return `${Math.max(1, Math.round(bytes / 1024))} KB`;
   return `${(bytes / 1024 / 1024).toFixed(1)} MB`;
+}
+
+const snapshotDateFormat = new Intl.DateTimeFormat("en-CA", {
+  day: "2-digit",
+  month: "2-digit",
+  timeZone: "Asia/Shanghai",
+  year: "numeric",
+});
+
+function describeSnapshot(source, count) {
+  const capturedAt = Date.parse(source?.capturedAt ?? "");
+  if (!Number.isFinite(capturedAt) || !Number.isInteger(source?.total)) return `共 ${count} 款可安装主题`;
+  const coverage = count >= source.total
+    ? `原站共 ${source.total} 套，已全部收录`
+    : `原站共 ${source.total} 套，收录热度前 ${count} 套`;
+  return `清单快照 ${snapshotDateFormat.format(capturedAt)} · ${coverage}`;
 }
 
 function sortedThemes() {
@@ -166,7 +183,7 @@ async function render() {
   if (revision !== state.renderRevision) return;
   elements.grid.innerHTML = visibleThemes.map(renderCard).join("");
   elements.grid.setAttribute("aria-busy", "false");
-  elements.status.textContent = `共 ${themes.length} 款可安装主题 · 第 ${state.page} / ${pageCount} 页`;
+  elements.status.textContent = `${describeSnapshot(state.source, themes.length)} · 第 ${state.page} / ${pageCount} 页`;
 }
 
 function goToPage(page, { scroll = true } = {}) {
@@ -221,6 +238,7 @@ elements.applyDialog.addEventListener("click", (event) => {
 try {
   const catalog = await loadCatalog();
   state.catalog = catalog.themes;
+  state.source = catalog.source ?? null;
   await render();
 } catch (error) {
   elements.grid.innerHTML = `<p class="empty-state">主题目录加载失败：${escapeHtml(error.message)}</p>`;

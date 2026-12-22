@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "lulubuddy-2",
+  "version": "0.1.2",
+  "name": "噜噜晚安",
+  "description": "夜色轻轻落下，噜噜已经睡着啦。 DreamSkin 原主题包适配，保留原背景图。",
+  "image": "lulubuddy-2.webp",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.57,
+    "focusY": 0.41,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#101522",
+    "panel": "#171E2D",
+    "panelAlt": "#222B3E",
+    "accent": "#F2A33A",
+    "glow": "#F6C879",
+    "text": "#F1F3F8",
+    "muted": "#AEB7C7",
+    "line": "#343D52"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "310a79e490902e376eddcbbf13867ae9a3cff7987bbeb4f7ccccd8d3ce428ef4",
+    "bytes": 59254,
+    "width": 2730,
+    "height": 1535
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "snow-flag-guard",
+  "version": "1.0.0",
+  "name": "雪中旗帜",
+  "description": "由 DreamSkin 社区主题「雪中旗帜」适配，保留原背景图。",
+  "image": "snow-flag-guard.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0,
+    "focusY": 0.48,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#15191E",
+    "panel": "#222932",
+    "panelAlt": "#303942",
+    "accent": "#D94A40",
+    "glow": "#FFE3A4",
+    "text": "#F8FAFB",
+    "muted": "#D4DDE3",
+    "line": "#61707B"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "66bf1db04747a18b5fae11960a9227a095f88670f2399df900224ad20c6c88cb",
+    "bytes": 2534646,
+    "width": 1672,
+    "height": 941
+  }
+}

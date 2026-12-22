@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "316",
+  "version": "0.1.0",
+  "name": "花",
+  "description": "由 DreamSkin 社区主题「花」适配，保留原背景图。",
+  "image": "316.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#131313",
+    "panel": "#1d1d1d",
+    "panelAlt": "#2a2a2a",
+    "accent": "#737373",
+    "glow": "#969696",
+    "text": "#f0f0f0",
+    "muted": "#939393",
+    "line": "#3f3f3f"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "25028066bee2b1e25421ff2a4024cbb371aa5a99718b6b95a0e2fd3361f36021",
+    "bytes": 2264033,
+    "width": 3840,
+    "height": 2160
+  }
+}

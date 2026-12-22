@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "lin-yiyi-night-lights",
+  "version": "1.0.0",
+  "name": "林一一",
+  "description": "夜色很长，灯光很近。 DreamSkin 原主题包适配，保留原背景图。",
+  "image": "lin-yiyi-night-lights.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.58,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#071219",
+    "panel": "rgba(8, 18, 27, 0.80)",
+    "panelAlt": "#10232e",
+    "accent": "#62cbd8",
+    "glow": "#2b92a7",
+    "text": "#eef8fa",
+    "muted": "#a7bbc2",
+    "line": "rgba(98, 203, 216, 0.28)"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "cf2b043da330f0a46dfae58d923f8e47e88d32b7c2ca9b49dd730ff6c6c1c820",
+    "bytes": 280816,
+    "width": 2560,
+    "height": 1440
+  }
+}

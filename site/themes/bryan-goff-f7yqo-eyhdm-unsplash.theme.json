@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "bryan-goff-f7yqo-eyhdm-unsplash",
+  "version": "0.1.0",
+  "name": "bryan goff f7YQo eYHdM unsplash",
+  "description": "由 DreamSkin 社区主题「bryan goff f7YQo eYHdM unsplash」适配，保留原背景图。",
+  "image": "bryan-goff-f7yqo-eyhdm-unsplash.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#131314",
+    "panel": "#1d1d1e",
+    "panelAlt": "#2a292b",
+    "accent": "#6b6bb6",
+    "glow": "#9090c8",
+    "text": "#f0eff0",
+    "muted": "#939394",
+    "line": "#3f3f40"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "e29913756185bfca37711d9fb53bbec5796747566963bbe41b3fb771bebf9501",
+    "bytes": 1138257,
+    "width": 4155,
+    "height": 2770
+  }
+}

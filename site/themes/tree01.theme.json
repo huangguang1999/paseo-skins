@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "tree01",
+  "version": "0.1.0",
+  "name": "tree",
+  "description": "由 DreamSkin 社区主题「tree」适配，保留原背景图。",
+  "image": "tree01.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.44,
+    "focusY": 0.46,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#131313",
+    "panel": "#1d1e1d",
+    "panelAlt": "#2a2b29",
+    "accent": "#b1dd8c",
+    "glow": "#e0edd4",
+    "text": "#f0f0ef",
+    "muted": "#939393",
+    "line": "#3f3f3f"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "17978570bfc80a2713b7765af0028b8037e3f614f30ae29a7d769deb44a362c5",
+    "bytes": 9400249,
+    "width": 2912,
+    "height": 1632
+  }
+}

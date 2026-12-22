@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "b-5",
+  "version": "0.1.0",
+  "name": "慵懒温存",
+  "description": "由 DreamSkin 社区主题「慵懒温存」适配，保留原背景图。",
+  "image": "b-5.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#141313",
+    "panel": "#1e1d1d",
+    "panelAlt": "#2b2a29",
+    "accent": "#d4b2a8",
+    "glow": "#dfc5be",
+    "text": "#f0f0ef",
+    "muted": "#949393",
+    "line": "#403f3f"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "01f4d2804ab77107fa8041378df6f5d166106caed5b2ec3ab6b0dc40626a1881",
+    "bytes": 51906,
+    "width": 960,
+    "height": 540
+  }
+}

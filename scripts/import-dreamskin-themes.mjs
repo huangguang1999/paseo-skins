@@ -20,8 +20,17 @@ function readOption(name) {
   return path.resolve(process.argv[index + 1]);
 }
 
+function readOptionalLimit() {
+  const index = process.argv.indexOf("--limit");
+  if (index === -1) return null;
+  const value = process.argv[index + 1];
+  if (!/^[1-9][0-9]*$/.test(value ?? "")) throw new Error("--limit must be a positive integer");
+  return Number.parseInt(value, 10);
+}
+
 const metadataPath = readOption("--metadata");
 const packagesDirectory = readOption("--packages");
+const limit = readOptionalLimit();
 const metadata = JSON.parse(await readFile(metadataPath, "utf8"));
 if (
   metadata.sort !== "popular" ||
@@ -43,9 +52,17 @@ for (const [index, item] of metadata.items.entries()) {
   }
 }
 
-const themeIdentifiers = resolveDreamSkinThemeIdentifiers(metadata.items);
+// The metadata must still describe the complete ranking; only its leading slice is published.
+const includedItems = metadata.items.slice(0, limit ?? metadata.total);
+const previousCatalog = JSON.parse(await readFile(catalogPath, "utf8"));
+const previousIdentifiers = new Map(
+  previousCatalog.themes
+    .filter((theme) => theme.sourceVersionId)
+    .map((theme) => [theme.sourceVersionId, theme.id]),
+);
+const themeIdentifiers = resolveDreamSkinThemeIdentifiers(includedItems, previousIdentifiers);
 const validatedThemes = [];
-for (const [index, sourceItem] of metadata.items.entries()) {
+for (const [index, sourceItem] of includedItems.entries()) {
   const packageBytes = await readFile(path.join(packagesDirectory, `${sourceItem.id}.zip`));
   const adaptation = adaptDreamSkinPackage({
     packageBytes,
@@ -62,7 +79,6 @@ if (new Set(validatedThemes.map(({ catalogTheme }) => catalogTheme.id)).size !==
   throw new Error("DreamSkin themes produced duplicate Paseo identifiers");
 }
 
-const previousCatalog = JSON.parse(await readFile(catalogPath, "utf8"));
 for (const theme of previousCatalog.themes) {
   const previewPath = path.join(siteRoot, theme.preview.replace(/^\.\//, ""));
   const manifestPath = path.join(siteRoot, theme.manifest.replace(/^\.\//, ""));
@@ -73,7 +89,7 @@ for (const theme of previousCatalog.themes) {
   ]);
 }
 
-for (const [index, sourceItem] of metadata.items.entries()) {
+for (const [index, sourceItem] of includedItems.entries()) {
   const packageBytes = await readFile(path.join(packagesDirectory, `${sourceItem.id}.zip`));
   const adaptation = adaptDreamSkinPackage({
     packageBytes,
@@ -94,6 +110,7 @@ await writeFile(
     name: "Paseo Skins",
     source: {
       capturedAt: metadata.capturedAt,
+      included: validatedThemes.length,
       sort: metadata.sort,
       total: metadata.total,
       url: metadata.sourceUrl,
@@ -124,4 +141,6 @@ await writeFile(
   provenancePath,
   `${[...retainedProvenanceLines, ...provenanceRows].join("\n")}\n`,
 );
-console.log(`Imported ${validatedThemes.length} verified DreamSkin packages with byte-identical backgrounds.`);
+console.log(
+  `Imported the top ${validatedThemes.length} of ${metadata.total} verified DreamSkin packages with byte-identical backgrounds.`,
+);

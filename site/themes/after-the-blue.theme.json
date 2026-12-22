@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "after-the-blue",
+  "version": "1.0.0",
+  "name": "余响 · AFTER THE BLUE",
+  "description": "由 DreamSkin 社区主题「余响 · AFTER THE BLUE」适配，保留原背景图。",
+  "image": "after-the-blue.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.78,
+    "focusY": 0.48,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#0b141b",
+    "panel": "#101c24",
+    "panelAlt": "#19262e",
+    "accent": "#b97d7d",
+    "glow": "#b8a078",
+    "text": "#e9e2d8",
+    "muted": "#aca99f",
+    "line": "rgba(184, 160, 120, 0.20)"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "986f4b08aca4c336feee98ee176b4962b38de200413eeaba76e2dc7a14eabe58",
+    "bytes": 2115009,
+    "width": 1672,
+    "height": 941
+  }
+}

@@ -9,10 +9,10 @@ import { createThemePackage } from "../scripts/theme-package.mjs";
 const expectedPopularThemeNames = [
   "晨雾山水",
   "休闲室内居家",
-  "mikuu full background",
-  "保险柜 办公室 卡通 DreamSkin 2560x1440",
-  "悟空（WUKONG）",
-  "三上悠亚",
+  "露西",
+  "蕾塞2",
+  "Codex 图像 2026年8月21日 17 24 30",
+  "DeepSeek-鲸鱼娘",
 ];
 
 test("public themes use distinct backgrounds and manifests", async () => {
@@ -30,8 +30,10 @@ test("public themes use distinct backgrounds and manifests", async () => {
   assert.equal(catalog.source.sort, "popular");
   assert.equal(catalog.source.url, "https://dreamskin.cc/gallery?community=popular");
   assert.ok(Number.isFinite(Date.parse(catalog.source.capturedAt)));
-  assert.equal(catalog.themes.length, catalog.source.total, "the public gallery should ship the complete captured collection");
-  assert.ok(catalog.themes.length >= 259, "the complete collection must not regress to the former top-30 subset");
+  assert.ok(Number.isInteger(catalog.source.total) && catalog.source.total > 0);
+  assert.equal(catalog.source.included, catalog.themes.length, "the catalog should declare how many ranked themes it ships");
+  assert.ok(catalog.source.included <= catalog.source.total, "the shipped themes must be a leading slice of the captured ranking");
+  assert.ok(catalog.themes.length >= 259, "the popular collection must not regress to the former top-30 subset");
   assert.equal(new Set(themeIdentifiers).size, catalog.themes.length);
   assert.equal(new Set(previews).size, catalog.themes.length);
   assert.equal(new Set(manifests).size, catalog.themes.length);

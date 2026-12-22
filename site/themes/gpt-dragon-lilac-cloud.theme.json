@@ -1,0 +1,34 @@
+{
+  "$schema": "https://huangguang1999.github.io/paseo-skins/schema/paseo-theme-v2.schema.json",
+  "schemaVersion": 2,
+  "id": "gpt-dragon-lilac-cloud",
+  "version": "0.1.0",
+  "name": "云紫 · GPT 龙娘",
+  "description": "由 DreamSkin 社区主题「云紫 · GPT 龙娘」适配，保留原背景图。",
+  "image": "gpt-dragon-lilac-cloud.png",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "homeOpacity": 0.96,
+    "workspaceOpacity": 0.2,
+    "utilityOpacity": 0.32
+  },
+  "colors": {
+    "background": "#f6f4fb",
+    "panel": "#fffefe",
+    "panelAlt": "#efebf7",
+    "accent": "#63518c",
+    "glow": "#554575",
+    "text": "#282336",
+    "muted": "#5f576b",
+    "line": "#c9c0d8"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "sha256": "1da41b38dddbe7a3a5010d3f31f9ccb3a9b6ac4065b888d939f1b0e7a0fdee6f",
+    "bytes": 1981510,
+    "width": 1672,
+    "height": 941
+  }
+}
