@@ -14,9 +14,9 @@ jobs:
     strategy:
       matrix:
         include:
-          - os: macos-14
+          - os: macos-15
             node-version: 22
-          - os: macos-14
+          - os: macos-15
             node-version: 24
           - os: ubuntu-24.04
             node-version: 22
